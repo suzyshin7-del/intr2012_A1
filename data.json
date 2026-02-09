@@ -1,0 +1,135 @@
+[
+    {
+        "id": "immigration_by_period",
+        "avondale": [
+            {
+                "label": "Recent Immigrants (2016-2021)",
+                "percentage": 15.2
+            },
+            {
+                "label": "Non-permanent residents",
+                "percentage": 11.5
+            },
+            {
+                "label": "Immigrated 2011-2015",
+                "percentage": 9.5
+            },
+            {
+                "label": "Immigrated 2001-2010",
+                "percentage": 14.5
+            },
+            {
+                "label": "Immigrated 1980-2000",
+                "percentage": 14.7
+            },
+            {
+                "label": "Immigrated Before 1980",
+                "percentage": 3.6
+            },
+            {
+                "label": "Born in Canada",
+                "percentage": 31.0
+            }
+        ],
+        "toronto": [
+            {
+                "label": "Recent Immigrants (2016-2021)",
+                "percentage": 7
+            },
+            {
+                "label": "Non-permanent residents",
+                "percentage": 5
+            },
+            {
+                "label": "Immigrated 2011-2015",
+                "percentage": 5
+            },
+            {
+                "label": "Immigrated 2001-2010",
+                "percentage": 11
+            },
+            {
+                "label": "Immigrated 1980-2000",
+                "percentage": 16
+            },
+            {
+                "label": "Immigrated Before 1980",
+                "percentage": 8
+            },
+            {
+                "label": "Born in Canada",
+                "percentage": 48
+            }
+        ]
+    },
+    {
+        "id": "household_size",
+        "data": [
+            {
+                "label": "1 Person",
+                "count": 2830,
+                "percentage": 40.4
+            },
+            {
+                "label": "2 Persons",
+                "count": 2465,
+                "percentage": 35.2
+            },
+            {
+                "label": "3 Persons",
+                "count": 1010,
+                "percentage": 14.4
+            },
+            {
+                "label": "4 Persons",
+                "count": 530,
+                "percentage": 7.6
+            },
+            {
+                "label": "5+ Persons",
+                "count": 165,
+                "percentage": 2.4
+            }
+        ]
+    },
+    {
+        "id": "structure_type",
+        "data": [
+            {
+                "label": "High-rise Apartment",
+                "percentage": 77.8
+            },
+            {
+                "label": "Low-rise Apartment",
+                "percentage": 8.9
+            },
+            {
+                "label": "Detached House",
+                "percentage": 6.9
+            },
+            {
+                "label": "Row House",
+                "percentage": 5.6
+            },
+            {
+                "label": "Duplex",
+                "percentage": 0.8
+            }
+        ]
+    },
+    {
+        "id": "condo_status",
+        "avondale": [
+            {
+                "label": "Not Condominium",
+                "count": 670,
+                "percentage": 9.6
+            },
+            {
+                "label": "Condominium",
+                "count": 6330,
+                "percentage": 90.4
+            }
+        ]
+    }
+]

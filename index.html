@@ -3,30 +3,257 @@
 
 <head>
 
-    <!-- METADATA GOES HERE -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
-    <link href="style.css" rel="stylesheet">
+  <!-- METADATA GOES HERE -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Neighbourhood of Arrival</title>
 
-    <!-- BOOTSTRAP 5 -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous">
-        </script>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
 
-    <!-- JQUERY -->
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
-        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
-    <script src="script.js"></script>
+  <!-- BOOTSTRAP 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+
+  <!-- CSS -->
+  <link href="style.css" rel="stylesheet">
+
+  <!-- JQUERY -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
 
 </head>
 
 <body>
 
-    <!-- CONTENT GOES HERE -->
-    <h1>Hello, world!</h1>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-8 mx-auto">
+
+        <div class="header-section">
+          <h1 class="title">A Neighbourhood of Arrival: Avondale</h1>
+          <p class="meta-info meta-accent">
+            📅 February 2026
+          </p>
+          <p class="meta-info meta-accent">
+            📊 Data Source: City of Toronto Neighbourhood Profiles (Avondale 153), 2021.
+          </p>
+        </div>
+
+        <div class="section">
+          <img src="avondale.png" alt="Avondale" class="hero-image">
+          <p class="section-paragraph">
+            Avondale is located in the central part of North York and is defined by major arterial roads that structure
+            both its physical form and its demographic role within Toronto. Bounded by Sheppard Avenue East, Yonge
+            Street, Bayview Avenue, and Highway 401, the neighbourhood sits at the intersection of key transit and
+            mobility corridors. This positioning provides direct access to major work areas across Toronto while
+            remaining outside the city’s core. As the data in this project shows, Avondale’s location has contributed to
+            its function as a neighbourhood of arrival, supporting high-density housing, a growing newcomer population,
+            and early-stage settlement patterns shaped by accessibility and connectivity rather than long-term
+            residential stability.
+          </p>
+        </div>
+
+        <div class="section">
+          <h2 class="section-title">✈️ Arrival Over Time</h2>
+          <div class="chart-container">
+            <canvas id="immigrationChart" height="180"></canvas>
+            <p class="chart-caption">Immigration by period in Avondale compared to the City of Toronto</p>
+          </div>
+          <p class="section-paragraph">
+            The comparison between Avondale and the City of Toronto highlights how strongly the neighbourhood functions
+            as a point of arrival. Compared to Toronto overall, Avondale has a significantly higher proportion of recent
+            immigrants and non permanent residents, while the share of residents born in Canada is substantially lower.
+            These differences point to a neighbourhood shaped by ongoing arrival rather than long term residence.
+            Instead of reflecting generational stability, Avondale’s population profile suggests a constant cycle of
+            entry, where newcomers settle temporarily as they navigate employment, housing, and integration within the
+            city. In this sense, Avondale functions less as a final destination and more as an early stage landing point
+            within Toronto’s broader migration landscape.
+          </p>
+        </div>
+
+        <div class="section">
+          <h2 class="section-title">🏢 Built Environment</h2>
+          <div class="row">
+            <div class="col-md-6">
+              <div class="chart-container">
+                <canvas id="structureChart" height="180"></canvas>
+                <p class="chart-caption">Private dwellings by structure type for Avondale</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="chart-container">
+                <canvas id="condoChart" height="180"></canvas>
+                <p class="chart-caption">Dwellings by condo status for Avondale</p>
+              </div>
+            </div>
+            <p class="section-paragraph">
+              Avondale’s built environment reveals how the neighbourhood supports early settlement for newcomers. While
+              77.8% of private
+              dwellings are apartments with five or more storeys, nearly 90% of all dwellings are condominiums. These
+              two
+              figures describe
+              different aspects of housing in Avondale. The first reflects the physical form of buildings, while the
+              second reflects ownership
+              structure. Together, they show that high-rise living in Avondale is largely associated with condominium
+              ownership rather than
+              purpose-built rental housing.
+            </p>
+            <p class="section-paragraph">
+              This concentration of high-rise condominium housing suggests a built environment designed for dense and
+              independent urban living.
+              Rather than large family-oriented housing, Avondale’s residential landscape prioritizes compact units
+              within
+              vertical developments.
+              This form of housing aligns with the needs of newcomers seeking accessibility, proximity to transit, and a
+              manageable entry point
+              into Toronto’s housing market.
+            </p>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2 class="section-title">🏠 A Neighbourhood of Small Households</h2>
+          <div class="chart-container">
+            <canvas id="householdChart" height="180"></canvas>
+            <p class="chart-caption">Household size distribution in Avondale</p>
+          </div>
+          <p class="section-paragraph">
+            The household size distribution in Avondale reinforces the neighbourhood’s role as a space for early
+            settlement. Over three quarters of households consist of one or two people, while larger households remain
+            relatively uncommon. This pattern aligns with the high concentration of condominium housing and suggests a
+            population made up largely of individuals, couples, and small households rather than long term, multi
+            generational families. The data indicates that Avondale supports a stage of settlement focused on
+            independence and flexibility, where residents prioritize manageable living arrangements as they establish
+            themselves economically and socially within the city.
+          </p>
+          <p class="section-paragraph">
+            Taken together, the data reveals Avondale as a neighbourhood shaped by movement, transition, and early
+            settlement rather than permanence. Its central North York location and direct access to major work areas
+            across Toronto have positioned it as a key entry point for newcomers. High proportions of recent immigrants
+            and non permanent residents, combined with dense high rise condominium housing and a strong prevalence of
+            one and two person households, illustrate a built and social environment designed to support arrival and
+            short to medium term settlement. Beyond the numbers, Avondale’s everyday landscape further reinforces this
+            role. The presence of numerous Asian restaurants and grocery stores, along with multicultural services,
+            creates a familiar and supportive environment for newcomers, easing the transition into city life. Together,
+            these spatial,
+            demographic, and cultural factors define Avondale as a place where
+            settlement begins and new urban lives take shape.
+          </p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <script>
+    fetch("data.json")
+      .then(res => res.json())
+      .then(json => {
+
+        // Immigration chart
+        const immigration = json.find(d => d.id === "immigration_by_period");
+
+        new Chart(
+          document.getElementById("immigrationChart"),
+          {
+            type: "bar",
+            data: {
+              labels: immigration.avondale.map(d => d.label),
+              datasets: [
+                {
+                  label: "Avondale (%)",
+                  data: immigration.avondale.map(d => d.percentage),
+                  backgroundColor: "#009c4a",
+                  borderWidth: 0
+                },
+                {
+                  label: "Toronto (%)",
+                  data: immigration.toronto.map(d => d.percentage),
+                  backgroundColor: "#4a6fa5",
+                  borderWidth: 0
+                }
+              ]
+            },
+            options: {
+              indexAxis: "y",
+              scales: {
+                x: { beginAtZero: true }
+              }
+            }
+          }
+        );
+
+        // Structure chart
+        const structure = json.find(d => d.id === "structure_type");
+
+        new Chart(
+          document.getElementById("structureChart"),
+          {
+            type: "pie",
+            data: {
+              labels: structure.data.map(d => d.label),
+              datasets: [{
+                label: "Structure Type (%)",
+                data: structure.data.map(d => d.percentage),
+                borderWidth: 1
+              }]
+            },
+            options: {}
+          }
+        );
+
+        // Condo chart
+        const condo = json.find(d => d.id === "condo_status");
+
+        new Chart(
+          document.getElementById("condoChart"),
+          {
+            type: "pie",
+            data: {
+              labels: condo.avondale.map(d => d.label),
+              datasets: [{
+                label: "Condo Status (%)",
+                data: condo.avondale.map(d => d.percentage),
+                backgroundColor: ["#d5a3a3", "#b8a8d8"],
+                borderWidth: 1
+              }]
+            },
+            options: {}
+          }
+        );
+
+        // Household chart
+        const household = json.find(d => d.id === "household_size");
+
+        new Chart(
+          document.getElementById("householdChart"),
+          {
+            type: "bar",
+            data: {
+              labels: household.data.map(d => d.label),
+              datasets: [{
+                label: "Household Size (%)",
+                data: household.data.map(d => d.percentage),
+                borderWidth: 1
+              }]
+            },
+            options: {
+              scales: {
+                y: { beginAtZero: true }
+              }
+            }
+          }
+        );
+
+      });
+  </script>
 
 </body>
 
